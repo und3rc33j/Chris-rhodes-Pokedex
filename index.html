@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chris Rhodes | Pokédex Entry</title>
+  <meta name="description" content="Pokédex-style profile for Chris Rhodes — Senior Business Intelligence / Insights Leader." />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#101a33;
+      --line:#25365f;
+      --text:#e8eefc;
+      --muted:#b8c4e6;
+      --accent:#6aa3ff;
+      --good:#46d39a;
+      --warn:#ffd166;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 700px at 20% 10%, #15244a 0%, var(--bg) 55%) fixed;
+      color:var(--text);
+      line-height:1.4;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 54px}
+    .topbar{
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+      margin-bottom:18px;
+    }
+    .badge{
+      display:inline-flex; gap:8px; align-items:center;
+      border:1px solid var(--line); background:rgba(16,26,51,.65);
+      padding:8px 10px; border-radius:12px;
+      font-size:13px; color:var(--muted);
+      backdrop-filter: blur(6px);
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:16px;
+    }
+    @media (max-width:860px){ .grid{grid-template-columns:1fr} }
+    .card{
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(16,26,51,.9) 0%, rgba(16,26,51,.7) 100%);
+      border-radius:18px;
+      padding:18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,.35);
+    }
+    .header{
+      display:flex; gap:14px; align-items:flex-start; justify-content:space-between;
+      margin-bottom:10px;
+    }
+    .name{
+      font-size:28px; font-weight:750; letter-spacing:.2px; margin:0;
+    }
+    .sub{
+      margin:6px 0 0; color:var(--muted); font-size:14px;
+    }
+    .id{
+      border:1px dashed var(--line);
+      padding:8px 10px;
+      border-radius:12px;
+      color:var(--muted);
+      font-size:13px;
+      white-space:nowrap;
+    }
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 0}
+    .chip{
+      border:1px solid var(--line);
+      background:rgba(11,16,32,.35);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .section-title{
+      margin:0 0 10px;
+      font-size:13px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .kv{
+      display:grid;
+      grid-template-columns: 160px 1fr;
+      gap:10px 12px;
+      font-size:14px;
+    }
+    .kv div:nth-child(odd){ color:var(--muted) }
+    .hr{
+      height:1px; background:var(--line); margin:14px 0;
+    }
+    .bars{display:grid; gap:10px}
+    .bar{
+      display:grid; grid-template-columns: 160px 1fr 54px;
+      gap:12px; align-items:center;
+      font-size:14px;
+    }
+    .meter{
+      border:1px solid var(--line);
+      border-radius:999px;
+      height:12px;
+      overflow:hidden;
+      background:rgba(11,16,32,.35);
+    }
+    .fill{height:100%; background:linear-gradient(90deg, var(--accent), var(--good))}
+    .pct{color:var(--muted); text-align:right; font-variant-numeric: tabular-nums}
+    .list{margin:0; padding-left:18px; color:var(--text)}
+    .list li{margin:6px 0}
+    .footer{
+      margin-top:18px;
+      display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;
+      color:var(--muted); font-size:13px;
+    }
+    .cta{
+      display:inline-flex; gap:8px; align-items:center;
+      border:1px solid var(--line);
+      background:rgba(106,163,255,.10);
+      padding:8px 12px;
+      border-radius:12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="badge">Pokédex Profile • Built for hiring teams who like signal + substance</div>
+      <div class="badge">Last updated: <span id="updated"></span></div>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <div class="header">
+          <div>
+            <h1 class="name">Chris Rhodes</h1>
+            <p class="sub">
+              Classification: Senior Business Intelligence Analyst / Insights Leader<br/>
+              Region: London (Hybrid) • Domain: Marketing Analytics • Tools: SQL, BI, Data Viz
+            </p>
+            <div class="chips">
+              <span class="chip">Type: Data • Insight • Influence</span>
+              <span class="chip">Focus: Marketing ROI</span>
+              <span class="chip">Style: Clear storytelling</span>
+              <span class="chip">Trait: Curious + accountable</span>
+            </div>
+          </div>
+          <div class="id">
+            No. 0025<br/>
+            CRH-UK
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <h2 class="section-title">Pokédex Entry</h2>
+        <p style="margin:0;color:var(--text);font-size:15px">
+          A senior analytics specialist who turns messy marketing signals into confident investment decisions.
+          Known for building KPI standards, scalable reporting, and stakeholder trust across multiple teams and domains.
+        </p>
+
+        <div class="hr"></div>
+
+        <h2 class="section-title">Core Abilities</h2>
+        <ul class="list">
+          <li>Owns end-to-end analytics: design → build → interpret → recommend → measure impact</li>
+          <li>Transforms disparate sources into decision-grade insight and standardised reporting</li>
+          <li>Optimises campaigns using experimentation, measurement frameworks, and clear KPI design</li>
+          <li>Builds dashboards that executives actually use, with narrative not noise</li>
+        </ul>
+
+        <div class="hr"></div>
+
+        <h2 class="section-title">Selected Achievements</h2>
+        <ul class="list">
+          <li><strong>[Add metric]</strong> Improved marketing reporting consistency across regions by <strong>[x%]</strong></li>
+          <li><strong>[Add metric]</strong> Reduced manual reporting effort by <strong>[x hrs/week]</strong> via automation</li>
+          <li><strong>[Add metric]</strong> Built campaign measurement that drove <strong>[£x]</strong> more efficient spend</li>
+        </ul>
+
+      </section>
+
+      <aside class="card">
+        <h2 class="section-title">Base Stats</h2>
+        <div class="bars">
+          <div class="bar">
+            <div>SQL Analysis</div>
+            <div class="meter"><div class="fill" style="width:92%"></div></div>
+            <div class="pct">92</div>
+          </div>
+          <div class="bar">
+            <div>Marketing Insight</div>
+            <div class="meter"><div class="fill" style="width:88%"></div></div>
+            <div class="pct">88</div>
+          </div>
+          <div class="bar">
+            <div>Stakeholder Influence</div>
+            <div class="meter"><div class="fill" style="width:90%"></div></div>
+            <div class="pct">90</div>
+          </div>
+          <div class="bar">
+            <div>Experimentation</div>
+            <div class="meter"><div class="fill" style="width:80%"></div></div>
+            <div class="pct">80</div>
+          </div>
+          <div class="bar">
+            <div>Data Storytelling</div>
+            <div class="meter"><div class="fill" style="width:91%"></div></div>
+            <div class="pct">91</div>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <h2 class="section-title">Key Details</h2>
+        <div class="kv">
+          <div>Experience</div><div>8–11 years (tailor to your exact number)</div>
+          <div>Domains</div><div>Marketing analytics, KPI design, performance reporting</div>
+          <div>Platforms</div><div>Looker/Tableau/Strategy (add your actual stack)</div>
+          <div>Methods</div><div>A/B testing, measurement frameworks, stats explanation</div>
+          <div>Style</div><div>Self-directed, collaborative, quality-obsessed</div>
+        </div>
+
+        <div class="hr"></div>
+
+        <h2 class="section-title">Links</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px">
+          <a href="#" title="LinkedIn">LinkedIn</a> •
+          <a href="#" title="Portfolio">Portfolio</a> •
+          <a href="#" title="Case Study">Case Study</a>
+        </p>
+
+        <div class="footer">
+          <span>Tip: keep CV conventional, put the personality here.</span>
+          <span class="cta">✅ Recruiter-safe signal</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const d = new Date();
+    document.getElementById("updated").textContent =
+      d.toLocaleDateString(undefined, { year:"numeric", month:"short", day:"2-digit" });
+
+    // Optional: set your links quickly
+    // document.querySelector('a[title="LinkedIn"]').href = "https://www.linkedin.com/in/yourhandle";
+  </script>
+</body>
+</html>
